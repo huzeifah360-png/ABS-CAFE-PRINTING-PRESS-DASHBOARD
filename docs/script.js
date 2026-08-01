@@ -844,7 +844,7 @@ function updateWorkbookChip() {
    that one file every month and every viewer picks it up automatically.
    ============================================================ */
 const SYNC_CONFIG = {
-  DATA_URL: "data/monthly-workbook.xlsx", // <-- path to the workbook inside your repo
+  DATA_URL: "monthly-workbook.xlsx", // <-- path to the workbook inside your repo
   POLL_INTERVAL_MS: 5 * 60 * 1000,        // re-check every 5 minutes while a tab is open
   ENABLED: true
 };
